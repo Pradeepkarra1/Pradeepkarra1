@@ -52,7 +52,7 @@ Specialized in transforming massive datasets (10M-500M records) into actionable 
 
 ## 💼 Professional Experience
 
-### 🎓 Central Michigan University | Data Analyst (Athletics Division)
+### 🎓 Central Michigan University | Data Analyst (Strategic Analyst and Analytics Specialist)
 **Aug 2023 - May 2025**
 - Processed 250K+ monthly ticket transactions with 40% improvement in revenue-audit accuracy
 - Automated multi-source reports using SQL & Power Query, reducing reporting time from 7-8 hours to real-time
