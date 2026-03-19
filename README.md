@@ -104,6 +104,10 @@ Interactive dashboards and data visualizations showcasing business intelligence 
 ### 🛒 [Handloom E-Commerce App](https://github.com/Pradeepkarra1/handlooms-stream-shop----Sample-app-)
 Full-stack TypeScript application for handloom business with inventory management.
 
+### 🛍️ [MagnifyScents Sales & Marketing Analytics](https://github.com/Pradeepkarra1/MagnifyScents-Sales-Analytics)
+
+End-to-end sales analytics for a perfume brand — EDA, customer segmentation, KPI dashboards, revenue trend analysis using Python, Pandas, and Excel.
+
 ---
 
 ## 📚 Research Publication
