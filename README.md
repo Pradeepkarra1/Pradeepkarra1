@@ -106,7 +106,7 @@ Full-stack TypeScript application for handloom business with inventory managemen
 
 ### 🛍️ [MagnifyScents Sales & Marketing Analytics](https://github.com/Pradeepkarra1/MagnifyScents-Sales-Analytics)
 
-End-to-end sales analytics for a perfume brand — EDA, customer segmentation, KPI dashboards, revenue trend analysis using Python, Pandas, and Excel.
+Excel-based Sales & Marketing Analytics for MagnifyScents perfume brand — KPI dashboards, customer segmentation, revenue trends, and pivot analysis. Includes insights report with 7 strategic recommendations. — EDA, customer segmentation, KPI dashboards, revenue trend analysis using Python, Pandas, and Excel.
 
 ---
 
