@@ -1,151 +1,166 @@
-# Hi there, I'm Pradeep Karra 👋
+# 👋 Pradeep Karra | Senior Data Analyst & Engineer
 
-## 📊 Data Analyst | 5+ Years Experience | MS in IT & Business Data Analytics
+**Building scalable data solutions across Finance, Banking, and Enterprise Analytics**
 
-🎓 **Master of Science** in Information Technology - Business Data Analytics | Central Michigan University (GPA: 3.75/4.0)  
-💼 Currently seeking **Data Analyst opportunities** in top tech companies across the US and India  
-📧 Pradeepkarra1@gmail.com | 📞 +1 (989) 506-3088  
-🔗 [LinkedIn](https://www.linkedin.com/in/karra-pradeep/) |
+📍 **Spring, TX** | 📧 **pradeepkarra1@gmail.com** | 📞 **+1 (989) 506-3088**
+🔗 **LinkedIn:** [linkedin.com/in/karra-pradeep](https://www.linkedin.com/in/karra-pradeep/)
 
 ---
 
-## 🚀 About Me
+## 🎯 About Me
 
-Data Analyst with **5 years of proven experience** delivering high-impact analytical solutions across:
-- 🏟️ **Athletics Operations** - Revenue analytics, ticketing optimization, fan behavior insights
-- 💳 **Fintech & Payments** - Google Pay risk analytics, fraud detection (200M+ monthly events)
-- 🛡️ **Fraud & Risk Management** - Real-time anomaly detection, risk scoring algorithms  
-- 📞 **CRM & Customer Analytics** - Support operations optimization, behavioral modeling
-- 🏭 **Manufacturing Quality** - Defect analysis, yield optimization
+**Senior Data Analyst with 6+ years of proven expertise** delivering AI-driven analytics and scalable data solutions across financial services, banking, and enterprise environments.
 
-Specialized in transforming massive datasets (10M-500M records) into actionable insights using statistical modeling, A/B experimentation, forecasting, and automated reporting.
+I specialize in:
+- **Data Engineering**: ETL pipeline development (Informatica, SQL, Python, Databricks, AWS Glue)
+- - **Business Intelligence**: Interactive dashboards and KPI analytics (Power BI, Tableau)
+  - - **Data Quality & Governance**: Ensuring accuracy and integrity across complex data ecosystems
+    - - **Cloud Architecture**: AWS, Snowflake, Databricks implementations
+      - - **Analytics & Insights**: Advanced SQL, statistical analysis, anomaly detection, forecasting
+       
+        - **AWS Certified Data Engineer** | **Google Data Analytics Professional** | **Lean Six Sigma Green Belt**
+        - **Master's in Information Technology (Business Data Analytics)** – Central Michigan University
+       
+        - ---
 
----
+        ## 🏆 Key Achievements
 
-## 💻 Technical Skills
+        ✅ **35% improvement in data accuracy** at CMU Athletics through systematic data validation & reconciliation
+        ✅ **65% enhancement in ETL throughput** on AWS Glue and Kafka streaming pipelines
+        ✅ **30% reduction in integration failures** through advanced systems analysis and root-cause investigation
+        ✅ **Real-time fraud detection system** reducing detection time from 3 hours to 2 minutes
+        ✅ **92% accuracy forecasting models** for attendee behavior and revenue pacing
+        ✅ **Automated reporting solutions** reducing manual report preparation from 7-8 hours to < 1 hour
 
-**Languages & Analytics:**  
-`Python` `SQL` `R` `Pandas` `NumPy` `Scikit-learn` `Statistical Modeling` `A/B Testing`
+        ---
 
-**BI & Visualization:**  
-`Power BI` `Tableau` `Splunk` `SAP BOBJ` `Excel VBA` `Power Query`
+        ## 💻 Technical Skills
 
-**Data Engineering & Cloud:**  
-`Snowflake` `AWS Glue` `Airflow` `Kafka` `dbt` `AWS` `Azure` `GCP`
+        **Programming & Scripting:**
+        Python | SQL | VBA | DAX
 
-**Specializations:**  
-`Forecasting Models` `Anomaly Detection` `KPI Optimization` `Data Quality` `ETL Pipelines`
+        **Databases & Data Platforms:**
+        SQL Server | MySQL | Oracle | PostgreSQL | DB2 | MS Access
 
----
+        **ETL & Data Engineering:**
+        Informatica | Databricks | AWS Glue | Kafka | dbt | Airflow | SQL-based ETL | Data Quality Validation
 
-## 🏆 Key Achievements
+        **Business Intelligence & Analytics:**
+        Power BI (DAX, Power Query) | Tableau | Excel (VBA, Pivot Tables, Power Query) | KPI Dashboards | Advanced Analytics
 
-✅ **Improved revenue-audit accuracy by 40%** at CMU Athletics through data validation & reconciliation  
-✅ **Reduced fraud detection time from 3 hours to 2 minutes** at Google Pay using ML-based anomaly detection  
-✅ **Increased early ticket purchases by 21%** through multivariate forecasting and A/B testing  
-✅ **Enhanced ETL throughput by 65%** on AWS Glue and Kafka streaming pipelines  
-✅ **Reduced complaint resolution time from 3 days to 11 hours** through workflow optimization at ICICI Bank  
-✅ **Achieved 92% accuracy** in attendance forecasting models for athletics operations  
-✅ **Built real-time dashboards** used live during events for crowd movement and revenue pacing
+        **Cloud Platforms:**
+        AWS (Certified) | Azure | Snowflake | Databricks | GCP
 
----
+        **Specializations:**
+        Time-Intelligence Modeling | Anomaly Detection | Forecasting | A/B Testing | Data Governance | Systems Analysis
 
-## 💼 Professional Experience
+        ---
 
-### 🎓 Central Michigan University | Data Analyst (Strategic Analyst and Analytics Specialist)
-**Aug 2023 - May 2025**
-- Processed 250K+ monthly ticket transactions with 40% improvement in revenue-audit accuracy
-- Automated multi-source reports using SQL & Power Query, reducing reporting time from 7-8 hours to real-time
-- Conducted A/B pricing experiments generating 12% lift in early purchases
-- Built ML-based fan engagement models for targeted marketing campaigns
-- Developed real-time operational dashboards for event-day decision making
+        ## 💼 Professional Experience
 
-### 💳 Genpact - Google Pay | Senior Data Analyst & Data Engineer
-**Jul 2021 - May 2023**
-- Analyzed 500GB daily transaction logs across 200M+ monthly UPI payment events
-- Enhanced AWS Glue ETL jobs increasing data throughput by 65%
-- Designed A/B experiments improving transaction success rates by 6.5%
-- Built anomaly detection reducing fraud detection time from 3 hours to 2 minutes
-- Conducted PSP latency diagnostics reducing payment timeouts by 19%
+        ### **Deep LLC** | Senior Data Analyst – Data Integration, ETL & BI Analytics
+        *Oct 2025 – Present*
 
-### 🏦 ICICI Bank | Analyst (Fraud, Risk & CRM Analytics)
-**Jun 2019 - Jul 2021**
-- Processed 10-15M daily transactions with 70% improvement in fraud detection speed
-- Reduced fraud complaints by 21% through customer behavior analysis
-- Improved first-contact resolution by 30% via CRM workflow optimization
-- Enhanced fraud model predictive lift by 18% through feature engineering
+        - Designed and deployed customized SQL-based ETL pipelines moving data across order management, logistics, and operational systems, achieving 35% improvement in data accuracy
+        - - Applied systems analysis to identify root causes of data mismatches across EDI (ANSI X12), JSON, and relational sources, reducing integration failures by 30%
+          - - Built interactive Power BI dashboards with dynamic KPIs, advanced DAX measures (rolling averages, YoY growth, time intelligence), and pivot-style reporting
+            - - Leveraged Databricks for large-scale data transformations and validation, ensuring high-quality analytics delivery
+              - - Performed comprehensive data profiling and anomaly detection, resolving data quality issues at source level
+                - - Collaborated with Finance, Operations, Risk, and IT teams in Agile cycles to deliver client-aligned analytics solutions
+                 
+                  - ### **Central Michigan University** | Data Analyst – Business Intelligence & Data Reporting
+                  - *Aug 2023 – May 2025*
+                 
+                  - - Developed ETL workflows using SQL and Databricks to transform data from enterprise systems, building trusted reporting datasets
+                    - - Converted manual Excel-based reporting into interactive Power BI dashboards, improving stakeholder data access
+                      - - Authored SQL-based transformation logic automating recurring workflows, reducing report prep time from 7-8 hours to under 1 hour
+                        - - Created advanced DAX measures leveraging CALCULATE, FILTER, ALL, RELATED, DATEADD, TOTALYTD functions for complex KPIs
+                          - - Designed scalable data models transforming raw operational data into structured business dimensions
+                            - - Mentored junior analysts and conducted rigorous dashboard validation across multiple filters and scenarios
+                             
+                              - ### **Genpact – Google Pay** | Senior Data Analyst & Data Engineer
+                              - *Jul 2021 – May 2023*
+                             
+                              - - Engineered ETL data pipelines using SQL, Python, and Databricks, standardizing and consolidating large transactional datasets from disparate sources
+                                - - Applied systems analysis to assess data quality across enterprise datasets, identifying and remediating duplicates, format mismatches, and mapping inconsistencies
+                                  - - Configured Power BI and Tableau dashboards consolidating disconnected reporting views into centralized analytics solutions
+                                    - - Wrote complex SQL queries (joins, CTEs, aggregations, subqueries, window functions) against SQL Server and Oracle for financial and operational analysis
+                                      - - Developed advanced DAX measures supporting percentage growth, conditional business rules, rolling trends, and dynamic KPI calculations
+                                        - - Automated recurring reporting workflows, replacing manual Excel processes with scalable, reusable data pipelines
+                                          - - Investigated reporting discrepancies by tracing data lineage, identifying incorrect joins and mapping gaps
+                                           
+                                            - ### **ICICI Bank** | Data Analyst – Financial Services & Transaction Analytics
+                                            - *Jun 2019 – Jul 2021*
+                                           
+                                            - - Extracted and analyzed transaction-level data from core banking systems using SQL and Excel, supporting operational and risk reporting
+                                              - - Applied systems analysis to identify duplicate records, delayed updates, and incorrect field mappings in financial data systems
+                                                - - Built ETL-style data workflows using SQL and Power Query, cleaning and transforming transaction data for compliance and operations teams
+                                                  - - Designed operational dashboards with exception monitoring, fraud flagging, and transaction trend visibility
+                                                    - - Automated recurring financial reporting workflows using SQL formulas and validation checks, reducing turnaround time
+                                                      - - Performed anomaly detection on transaction data to identify processing bottlenecks and potential fraud patterns
+                                                       
+                                                        - ---
 
----
+                                                        ## 🎓 Education
 
-## 🎓 Certifications
+                                                        **Master of Science, Information Technology (Business Data Analytics)**
+                                                        Central Michigan University | May 2025 | GPA: 3.75/4.0
 
-🏅 AWS Certified Machine Learning Engineer Associate (MLA-C01)  
-🏅 AWS Certified Cloud Practitioner  
-🏅 Lean Six Sigma Green Belt Level II  
-🏅 Oracle Analytics Cloud Professional  
-🏅 Google Cloud Looker LookML  
-🏅 Introduction to Generative AI & Large Language Models  
-🏅 Citi Markets Quantitative Analysis  
-🏅 Deloitte Data Analytics Simulation
+                                                        **Bachelor of Technology – Electronics & Communication Engineering**
+                                                        St. Martin's Engineering College | May 2019
 
----
+                                                        ---
 
-## 📂 Featured Projects
+                                                        ## 🏅 Certifications & Credentials
 
-### 🤖 [Machine Learning Levels](https://github.com/Pradeepkarra1/machine-learning-levels)
-Step-by-step ML projects using Python and Jupyter notebooks covering classification, regression, time series, and NLP with real datasets.
+                                                        ✅ **AWS Certified Data Engineer – Associate**
+                                                        ✅ **AWS Certified Cloud Practitioner**
+                                                        ✅ **Google Data Analytics Professional Certificate**
+                                                        ✅ **Databricks Fundamentals Certification**
+                                                        ✅ **Lean Six Sigma Green Belt**
 
-### 🏥 [Healthcare Data Analysis in R](https://github.com/Pradeepkarra1/R-project-Health-care-data-)
-Comprehensive healthcare data analysis project using R for statistical modeling and predictive analytics.
+                                                        ---
 
-### 📊 [Tableau Visualizations](https://github.com/Pradeepkarra1/Tableau)
-Interactive dashboards and data visualizations showcasing business intelligence capabilities.
+                                                        ## 🔧 Tools & Systems Expertise
 
-### 🛒 [Handloom E-Commerce App](https://github.com/Pradeepkarra1/handlooms-stream-shop----Sample-app-)
-Full-stack TypeScript application for handloom business with inventory management.
+                                                        **ERP & Core Banking Systems:** SAP, Oracle Financial Systems, ICICI Core Banking
+                                                        **Data Integration:** Informatica, EDI (ANSI X12), JSON parsing, relational databases
+                                                        **Methodologies:** Agile, Lean Six Sigma, Systems Analysis, Data Governance
+                                                        **Documentation & Collaboration:** Technical documentation, stakeholder management, cross-functional leadership
 
-### 🛍️ [MagnifyScents Sales & Marketing Analytics](https://github.com/Pradeepkarra1/MagnifyScents-Sales-Analytics)
+                                                        ---
 
-Excel-based Sales & Marketing Analytics for MagnifyScents perfume brand — KPI dashboards, customer segmentation, revenue trends, and pivot analysis. Includes insights report with 7 strategic recommendations. — EDA, customer segmentation, KPI dashboards, revenue trend analysis using Python, Pandas, and Excel.
+                                                        ## 🎯 Currently Open To
 
----
+                                                        🌟 **Senior Data Analyst / Data Engineer** roles in:
+                                                        - **Fintech & Payments** | **Banking & Financial Services** | **Enterprise Analytics**
+                                                       
+                                                        - 📍 **Locations:** US-based (Texas) | Remote-first preferred | Open to relocation
+                                                       
+                                                        - 💡 **Looking for opportunities** to drive data-driven decision making and build scalable analytics solutions that deliver measurable business impact.
+                                                       
+                                                        - ---
 
-## 📚 Research Publication
+                                                        ## 📌 What I'm Building
 
-📄 **Detection of Diseases in the Leaf by Using Image Processing Techniques**  
-Research focused on image segmentation, feature extraction, and classification for agricultural disease detection  
-[Read Paper](https://www.irjet.net/archives/V6/i5/IRJET-V6I592.pdf)
+                                                        This repository serves as my professional portfolio. You'll find:
+                                                        - ETL pipeline implementations and data engineering best practices
+                                                        - - SQL optimization techniques and complex query examples
+                                                          - - Power BI/Tableau dashboard architectures
+                                                            - - Python scripts for data analysis and automation
+                                                              - - Cloud-based data solutions (AWS, Databricks, Snowflake)
+                                                               
+                                                                - ---
 
----
+                                                                ## 📞 Let's Connect!
 
-## 📈 GitHub Stats
+                                                                💬 Open to discussing data engineering, analytics architecture, and scalable data solutions.
+                                                                📧 **Email:** pradeepkarra1@gmail.com
+                                                                🔗 **LinkedIn:** [linkedin.com/in/karra-pradeep](https://www.linkedin.com/in/karra-pradeep/)
+                                                                📱 **Phone:** +1 (989) 506-3088
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Pradeepkarra1&show_icons=true&theme=tokyonight)
+                                                                **Happy to collaborate on data projects, discuss best practices, or explore new opportunities!**
 
----
+                                                                ---
 
-## 🎯 Currently Working On
-
-🔹 Building AI-powered automation tools for job applications  
-🔹 Developing data analytics portfolio projects  
-🔹 Contributing to open-source analytics libraries  
-🔹 Expanding machine learning expertise in NLP and computer vision
-
----
-
-## 🤝 Let's Connect!
-
-I'm actively seeking **Data Analyst roles** where I can leverage my experience in analytics, machine learning, and business intelligence to drive data-driven decisions. Open to opportunities in:
-- Fortune 500 companies
-- Tech startups
-- Fintech and payments
-- Healthcare analytics
-- E-commerce and retail
-
-📧 **Email:** Pradeepkarra1@gmail.com  
-🔗 **LinkedIn:** [linkedin.com/in/pradeepkarra1](https://www.linkedin.com/in/pradeepkarra1)  
-💼 **Status:** Open to opportunities | OPT visa holder
-
----
-
-⭐️ From [Pradeepkarra1](https://github.com/Pradeepkarra1)
+                                                                *Last updated: June 2026*
