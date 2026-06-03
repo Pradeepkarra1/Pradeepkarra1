@@ -2,7 +2,7 @@
 
 **Building scalable data solutions across Finance, Banking, and Enterprise Analytics**
 
-📍 **Spring, TX** | 📧 **pradeepkarra1@gmail.com** | 📞 **+1 (989) 506-3088**
+📍 **USA** | 📧 **pradeepkarra1@gmail.com** | 📞 **+1 (989) 506-3088**
 🔗 **LinkedIn:** [linkedin.com/in/karra-pradeep](https://www.linkedin.com/in/karra-pradeep/)
 
 ---
